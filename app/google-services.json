@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365825810740",
+    "project_id": "lgkfb-f41da",
+    "storage_bucket": "lgkfb-f41da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365825810740:android:8e1ccf99df30af7f820561",
+        "android_client_info": {
+          "package_name": "com.example.lgk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa56Qp3YGwh-Zz1oZRAhsweyzqPOaCGrI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
